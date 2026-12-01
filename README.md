@@ -28,6 +28,8 @@ Anders als in der Original-Version, bei der die Texte fest im Code verankert sin
 *   ✨ **Filter-Funktion für Bilder** – bei vielen Bildern schnell zum Ziel (Alle, a-c, d-f, etc.).
 *   ✨ **Detaillierte Expo-Einstellungen** – separate Seite für Quer-, Höhen- und Seitenruder (ohne Zwang zu Dual Rate).
 *   ✨ **Bugfixes** – einige kleinere Fehler der Original-Version behoben.
+*   ✨ **Detaillierte Butterfly-Einstellungen** – separate für 1 Querruder Servo, 2 Querruder Servo oder V-leitwerk .
+
 
 ### Screenshots
 
@@ -40,6 +42,10 @@ Anders als in der Original-Version, bei der die Texte fest im Code verankert sin
 | Modellbild | Detailliertes Expo |
 | :---: | :---: |
 | ![Modellbild](03-modellimage.png) | ![Expo](04-expo.png) |
+
+| Butterfly 1 Servo | Butterfly 2 Servo |
+| :---: | :---: |
+| ![Modellbild](05-butterfly1servo.png) | ![05-butterfly2servo.png) |
 
 ### Enthaltene Assistenten
 
@@ -108,6 +114,7 @@ Unlike the original version, where texts are hardcoded, this wizard features **t
 *   ✨ **Filter function for images** – quickly find what you need (All, a-c, d-f, etc.).
 *   ✨ **Detailed Expo settings** – separate page for aileron, elevator, and rudder (without mandatory dual rate).
 *   ✨ **Bug fixes** – some minor bugs from the original version fixed.
+*   ✨ Detailed butterfly settings** – separate options for 1 aileron servo, 2 aileron servos, or V-tail
 
 ### Screenshots
 
