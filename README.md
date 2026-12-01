@@ -45,7 +45,12 @@ Anders als in der Original-Version, bei der die Texte fest im Code verankert sin
 
 | Butterfly 1 Servo | Butterfly 2 Servo |
 | :---: | :---: |
-| ![Modellbild](05-butterfly1servo.png) | ![05-butterfly2servo.png) |
+| ![Modellbild](05-butterfly1servo.png) | ![06-butterfly2servo.png) |
+
+| Butterfly 1 Servo | 
+| :---: | :---: |
+| ![Modellbild](07-butterflyvtail.png) |
+
 
 ### Enthaltene Assistenten
 
