@@ -125,13 +125,21 @@ Unlike the original version, where texts are hardcoded, this wizard features **t
 
 *(Here are the four most important new features at a glance)*
 
-| Language Selection | Model Name |
+| Language selection | Model name |
 | :---: | :---: |
-| ![Language](01-sprachauswahl.png) | ![Model Name](02-modellname.png) |
+| ![Sprachauswahl](01-sprachauswahl.png) | ![Modellname](02-modellname.png) |
 
-| Model Image | Detailed Expo |
+| Model image | Detailed Expo |
 | :---: | :---: |
-| ![Image](03-modellimage.png) | ![Expo](04-expo.png) |
+| ![Modellbild](03-modellimage.png) | ![Expo](04-expo.png) |
+
+| Butterfly 1 Servo | Butterfly 2 Servo |
+| :---: | :---: |
+| ![Modellbild](05-butterfly1servo.png) | ![2 Servo](06-butterfly2servo.png) |
+
+| Butterfly V-tail| 
+| :---: |
+| ![Modellbild](07-butterflyvtail.png) | 
 
 ### Included Wizards
 
